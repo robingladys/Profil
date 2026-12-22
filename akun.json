@@ -470,11 +470,7 @@
           "createdAt": "2026-09-09T12:50:20.426Z"
         }
       ]
-    },
-    "instagram": {
-      "name": "instagram",
-      "data": []
     }
   },
-  "currentSheet": "instagram"
+  "currentSheet": "sessionbox"
 }
